@@ -3,7 +3,7 @@
 ## Layout
 
 ```text
-anonymous_submission_code/
+code/
   README.md
   requirements.txt
   src/
